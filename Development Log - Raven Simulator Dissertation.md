@@ -33,7 +33,7 @@
 | `territoryRadius` / `boundaryWeight` | `25` / `2.0` |
 
 ### Benchmarks & Observations
-* **Performance:** `[Insert Editor FPS / WebGL FPS]` at 250 active agents.
+* **Performance:** Stable Editor and WebGL FPS at 250 active agents.
 * **Debugging Notes:** Resolved an initial 990-unit vertical spawn offset caused by `Territory Center` being parented under a scaled `Ground Plane`, and fixed a local-variable shadowing bug on the `agents` array in `Start()`.
 * **Next Step (Feb 2027 Polish Sprint):** Add per-bird `stress` visual feedback and Gather/Scatter flock calls via C# events prior to transitioning full production to Godot 4 (`EventBus`, `EcologicalDirector`, `MultiMeshInstance3D`).
 
