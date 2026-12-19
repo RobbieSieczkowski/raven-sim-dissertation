@@ -24,7 +24,7 @@ This repository accompanies dissertation research on educational game design.
 
 ## Requirements
 
-- Unity **6000.3.24f1** (Unity 6.3 LTS)
+- Unity **6000.7.1f1** (Unity 6.7 LTS)
 - Universal Render Pipeline
 - WebGL Build Support module
 - Git LFS
